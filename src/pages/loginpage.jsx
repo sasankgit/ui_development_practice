@@ -6,6 +6,14 @@ export default function Login(){
                     Login page
                 </h2>
                 <form className="bg-red-500 flex p-5 shadow-md">
+                    <label>
+                        USERNAME
+                    </label>
+                    
+                    <input 
+                    type = "text"
+                    className="border rounded-2xl p-1 shadow-green-500 shadow-2xl"
+                    />
 
                 </form>
 
